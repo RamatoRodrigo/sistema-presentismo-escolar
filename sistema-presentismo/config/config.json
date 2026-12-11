@@ -1,0 +1,26 @@
+{
+    "attendance": {
+        "class_multipliers": {
+            "regular": 1,
+            "ed_fisica": 0.5
+        },
+        "states": {
+            "presente": 0,
+            "ausente": 1,
+            "tarde": {
+                "within_tolerance": 0.5,
+                "beyond_tolerance": 1
+            },
+            "retiro_anticipado": 1
+        },
+        "max_late_minutes": 20,
+        "justified_absences_limit": null
+    },
+    "risk": {
+        "max_absences": 15,
+        "thresholds": [
+            0.5,
+            0.75
+        ]
+    }
+}

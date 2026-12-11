@@ -1,0 +1,18 @@
+# Credenciales y variables de entorno
+.env
+.env.*
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Configuración personal del editor
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
