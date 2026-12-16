@@ -51,3 +51,9 @@ El script también puede leer `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` y `DB_P
 - **Riesgo:** los umbrales se calculan como proporción del máximo y se redondean hacia arriba (para un máximo de 15: 8 y 12).
 
 Los valores iniciales están centralizados en `sistema-presentismo/config/config.json`. El cálculo aplica el valor del estado y el multiplicador del tipo de clase; una tardanza sin minutos registrados se interpreta dentro de la tolerancia. Los alumnos inactivos se excluyen del panel de riesgo, pero permanecen disponibles en el listado y sus fichas.
+
+## Tiempo de desarrollo
+
+El desafío se desarrolló durante aproximadamente 7 días, contemplando las etapas de análisis del problema, definición de las reglas de negocio, configuración de la base de datos, diseño de la solución, desarrollo y pruebas. 
+
+La mayor parte del tiempo la invertí en tareas de investigación y documentación. Luego, en la validación del funcionamiento de la aplicación, procurando que la interfaz sea intuitiva y fácil de navegar, y asegurando que el sistema brinde utilidad y visibilidad de la información.
