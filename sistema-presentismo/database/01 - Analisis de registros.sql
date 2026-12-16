@@ -5,6 +5,7 @@
 -- 2) Borrado lógico
 -- 3) Registros duplicados
 -- 4) Detalle ampliado de registros duplicados
+-- 5) Registros de alumnos que tienen en campo justificada valor NULL
 -- =============================================================
 USE sistema_asistencias;
 
@@ -58,4 +59,23 @@ ORDER BY
     p.fecha,
     p.tipo_clase,
     p.id;
+
+-- 05 Registros de alumnos que tienen en campo justificada valor NULL
+SELECT
+    p.id,
+    a.nombre,
+    a.apellido,
+    p.alumno_id,
+    p.fecha,
+    p.estado,
+    p.tipo_clase,
+    p.justificada,
+    p.minutos_tarde,
+    p.observaciones
+FROM presentismo p
+INNER JOIN alumnos a
+    ON p.alumno_id = a.id
+WHERE p.justificada IS NULL
+  AND p.estado = 'ausente'
+ORDER BY p.fecha;
     
